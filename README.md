@@ -39,20 +39,20 @@ The Problems tab lists things in a save that the game may trip over. For example
 - a Unique ancillary or a one-per-faction title held twice
 - traits or ancillaries that the mod's files don't have (a save from another mod version)
 - a dead faction leader or heir
-- a save the game will refuse to load because the mod's data files changed since it was made (data hashing)
+- a save the game will refuse to load because the mod's data files or units changed since it was made (data hashing)
 - a campaign script damaged by the game
 
 ## Editing
 
 Every edit is checked before it is saved: the result must read back exactly, with a valid checksum. Supported edits, for M2EX and original-game saves:
 
-- a faction's treasury
+- a faction's treasury, and its campaign and battle difficulty
 - a character's traits, ancillaries and age
 - the diplomatic stance between two factions, with the same side effects as the game's own stance change
 - a settlement's level and walls, its buildings, its population and its guild points
 - a unit's soldiers, experience, armour and weapon levels
 - script and event counters, and swapping the campaign script stored in the save
-- turning off a save's data hashing, so it loads after the mod's data files changed
+- turning off a save's data hashing, so it loads after the mod's data files or units changed
 
 "Review..." lists unsaved changes and undoes any of them. Load an edited save in the game and check it before you rely on it.
 
