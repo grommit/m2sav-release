@@ -8,6 +8,8 @@ Edits are always written to a **new file**: the save you opened is never changed
 
 This repository holds releases only. The source code is not published.
 
+![The Characters tab: a faction's characters, and the selected one's family, traits and edit controls](images/characters.png)
+
 ## Download
 
 Get the latest zip from the [Releases page](../../releases/latest), unzip everything into one folder, and keep the files together.
@@ -28,6 +30,14 @@ Open a save with File > Open, or drop it on the viewer's window. The tabs:
 - **Diff**, which compares two saves of one campaign
 
 Any tab can be exported to CSV. F5 reloads the save after the game writes a newer one. `m2sav-cli` does the same from a command prompt; run it with no arguments for the list of commands.
+
+![The Overview tab: format, mod, date, player, checksum, load check and counts](images/overview.png)
+
+![The Factions tab: treasury, income, settlements, armies and leader of every faction](images/factions.png)
+
+![The Settlements tab: a faction's settlements, and the selected one's garrison, buildings and edit controls](images/settlements.png)
+
+*Screenshots: an EBII campaign (Makedonia, turn 204).*
 
 ## Finding problems
 
