@@ -58,7 +58,7 @@ Every edit is checked before it is saved: the result must read back exactly, wit
 
 - a faction's treasury, and its campaign and battle difficulty
 - a character's traits, ancillaries and age
-- the diplomatic stance between two factions, with the same side effects as the game's own stance change
+- the diplomatic stance between two factions (allied, neutral, neutral with a truce, or war), with the same side effects as the game's own stance change
 - a settlement's level and walls, its buildings, its population and its guild points
 - a unit's soldiers, experience, armour and weapon levels
 - script and event counters, and swapping the campaign script stored in the save
