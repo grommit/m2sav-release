@@ -60,9 +60,9 @@ Every edit is checked before it is saved: the result must read back exactly, wit
 - a character's traits, ancillaries and age
 - the diplomatic stance between two factions (allied, neutral, neutral with a truce, or war), with the same side effects as the game's own stance change
 - a settlement's level and walls, its buildings, its population and its guild points
-- a unit's soldiers, experience, armour and weapon levels
+- a unit's soldiers, experience, armour and weapon levels, and whether it counts as a hired mercenary (which pool it retrains from)
 - script and event counters
-- the campaign script stored in the save: swap in a changed version, also with commands added or removed. The script's progress is kept, and a script with lines the game would skip is refused with a report of each one
+- the campaign script stored in the save: swap in a changed version, also with commands added or removed. The script's progress is kept, and a script with lines the game would skip is refused with a report of each one. If your M2EX is newer than the parser, Force lets in commands the parser doesn't know yet
 - turning off a save's data hashing, so it loads after the mod's data files or units changed
 
 "Review..." lists unsaved changes and undoes any of them. Load an edited save in the game and check it before you rely on it.
