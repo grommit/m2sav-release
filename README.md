@@ -25,7 +25,7 @@ Get the latest zip from the [Releases page](../../releases/latest), unzip everyt
 Open a save with File > Open, or drop it on the viewer's window. The tabs:
 
 - **Overview** and **Problems**
-- **Factions**, **Characters**, **Settlements**, **Armies** and **Foreign armies** (other factions' armies inside your territory)
+- **Factions**, **Characters**, **Settlements**, **Culture** (the religions of each settlement's province), **Armies** and **Foreign armies** (other factions' armies inside your territory)
 - **Diplomacy**, **Messages**, **Counters** and the campaign **Script**
 - **Diff**, which compares two saves of one campaign
 
@@ -60,6 +60,7 @@ Every edit is checked before it is saved: the result must read back exactly, wit
 - a character's traits, ancillaries and age
 - the diplomatic stance between two factions (allied, neutral, neutral with a truce, or war), with the same side effects as the game's own stance change
 - a settlement's level and walls, its buildings, its population and its guild points
+- the religions of a settlement's province (EBII's cultures), in whole percent
 - a unit's soldiers, experience, armour and weapon levels, and whether it counts as a hired mercenary (which pool it retrains from)
 - script and event counters
 - the campaign script stored in the save: swap in a changed version, also with commands added or removed. The script's progress is kept, and a script with lines the game would skip is refused with a report of each one. If your M2EX is newer than the parser, Force lets in commands the parser doesn't know yet
